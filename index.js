@@ -38,4 +38,5 @@ app.get('/download', async (req, res) => {
     }
 });
 
-app.listen(PORT, () => console.log(\`Servidor rodando na porta \${PORT}\`));
+
+app.listen(PORT, () => console.log(`Servidor rodando na porta ${PORT}`));
